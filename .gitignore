@@ -1,0 +1,10 @@
+# Puzzle inputs (Advent of Code asks not to redistribute them)
+input.txt
+
+# Compiled binaries
+day_*/day[0-9]*
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
