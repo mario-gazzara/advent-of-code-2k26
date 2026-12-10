@@ -220,6 +220,7 @@ int layout(Node *nodes, int max_id) {
     place(nodes, b, 1, 0);
     place(nodes, c, 0, 1);
     place(nodes, d, 1, 1);
+
     queue[tail++] = b;
     queue[tail++] = c;
     queue[tail++] = d;
